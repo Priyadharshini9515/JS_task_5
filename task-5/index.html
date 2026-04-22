@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <style>
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+  }
+
+  #calculator {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    text-align: center;
+  }
+
+  #output {
+    width: 220px;
+    height: 45px;
+    margin-bottom: 15px;
+    text-align: right;
+    font-size: 1.4em;
+    padding: 5px 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: rgba(255,255,255,0.2);
+    color: white;
+  }
+
+  button {
+    width: 50px;
+    height: 50px;
+    margin: 6px;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: rgba(255,255,255,0.2);
+    color: white;
+    transition: 0.2s;
+  }
+
+  button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 10px rgba(255,255,255,0.5);
+  }
+
+  button:active {
+    transform: scale(0.95);
+  }
+
+  .operator {
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    color: black;
+    font-weight: bold;
+  }
+
+  .equal {
+    background: linear-gradient(to right, #00c853, #b2ff59);
+    color: black;
+    font-weight: bold;
+  }
+
+  .clear {
+    background: linear-gradient(to right, #ff416c, #ff4b2b);
+    color: white;
+    font-weight: bold;
+  }
+</style>
+
+</head>
+<body>
+       <div id="calculator">
+        <input type="text" id="output" readonly><br>
+        <button>0</button>
+        <button>1</button>
+        <button>2</button>
+        <button class="operator">+</button><br>
+        <button>3</button>
+        <button>4</button>
+        <button>5</button>
+        <button class="operator">-</button><br>
+        <button>6</button>
+        <button>7</button>
+        <button>8</button>
+        <button class="operator">*</button><br>
+        <button>9</button>
+        <button class="clear">C</button>
+        <button class="equal">=</button>
+        <button class="operator">/</button>
+    </div>
+
+   <script src="main.js"></script>
+
+</body>
+</html>
